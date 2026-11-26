@@ -8,7 +8,6 @@ import {
   Wifi,
   Printer,
   Package,
-  TrendingUp,
   Table2,
   Users,
   FileText,
@@ -50,11 +49,6 @@ const categories = [
         icon: Printer,
         href: "http://scanreis2.hospedagemdesites.ws/contr_int/impressoras.pdf",
       },
-      {
-        label: "Estoque Terceiros",
-        icon: Package,
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/terceiros.pdf",
-      },
     ],
   },
   {
@@ -64,11 +58,6 @@ const categories = [
     iconBg: "bg-violet-50 border-violet-100",
     accent: "border-l-violet-400",
     items: [
-      {
-        label: "Funil de Vendas",
-        icon: TrendingUp,
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/funilvda.pdf",
-      },
       {
         label: "Tabela Scanreis",
         icon: Table2,

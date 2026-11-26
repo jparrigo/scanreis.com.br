@@ -7,7 +7,6 @@ import {
   ShoppingBag,
   UserCheck,
   Trophy,
-  Receipt,
   ChevronRight,
   ExternalLink,
 } from "lucide-react";
@@ -22,16 +21,16 @@ const categories = [
     accent: "border-l-[#FFC124]",
     items: [
       {
-        label: "DRE 2023",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/drescanreis2023.pdf",
-      },
-      {
-        label: "DRE 2024",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/drescanreis2024.pdf",
-      },
-      {
         label: "DRE 2025",
         href: "http://scanreis2.hospedagemdesites.ws/contr_int/drescanreis2025.pdf",
+      },
+      {
+        label: "DRE 2026",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/drescanreis2026.pdf",
+      },
+      {
+        label: "DRE 2027",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/drescanreis2027.pdf",
       },
     ],
   },
@@ -43,16 +42,16 @@ const categories = [
     accent: "border-l-emerald-400",
     items: [
       {
-        label: "Finanças 2023",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/saldo2023.pdf",
-      },
-      {
-        label: "Finanças 2024",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/saldo2024.pdf",
-      },
-      {
         label: "Finanças 2025",
         href: "http://scanreis2.hospedagemdesites.ws/contr_int/saldo2025.pdf",
+      },
+      {
+        label: "Finanças 2026",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/saldo2026.pdf",
+      },
+      {
+        label: "Finanças 2027",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/saldo2027.pdf",
       },
     ],
   },
@@ -64,16 +63,16 @@ const categories = [
     accent: "border-l-blue-400",
     items: [
       {
-        label: "Vendas 2023",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/vendas2023.pdf",
-      },
-      {
-        label: "Vendas 2024",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/vendas2024.pdf",
-      },
-      {
         label: "Vendas 2025",
         href: "http://scanreis2.hospedagemdesites.ws/contr_int/vendas2025.pdf",
+      },
+      {
+        label: "Vendas 2026",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/vendas2026.pdf",
+      },
+      {
+        label: "Vendas 2027",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/vendas2027.pdf",
       },
     ],
   },
@@ -85,16 +84,16 @@ const categories = [
     accent: "border-l-violet-400",
     items: [
       {
-        label: "Agente 2023",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/agente2023.pdf",
-      },
-      {
-        label: "Agente 2024",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/agente2024.pdf",
-      },
-      {
         label: "Agente 2025",
         href: "http://scanreis2.hospedagemdesites.ws/contr_int/agente2025.pdf",
+      },
+      {
+        label: "Agente 2026",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/agente2026.pdf",
+      },
+      {
+        label: "Agente 2027",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/agente2027.pdf",
       },
     ],
   },
@@ -106,23 +105,20 @@ const categories = [
     accent: "border-l-amber-400",
     items: [
       {
-        label: "Ranking 2023",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/ranking2023.pdf",
-      },
-      {
-        label: "Ranking 2024",
-        href: "http://scanreis2.hospedagemdesites.ws/contr_int/ranking2024.pdf",
-      },
-      {
         label: "Ranking 2025",
         href: "http://scanreis2.hospedagemdesites.ws/contr_int/ranking2025.pdf",
+      },
+      {
+        label: "Ranking 2026",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/ranking2026.pdf",
+      },
+      {
+        label: "Ranking 2027",
+        href: "http://scanreis2.hospedagemdesites.ws/contr_int/ranking2027.pdf",
       },
     ],
   },
 ];
-
-const EXTRATO_URL =
-  "http://scanreis2.hospedagemdesites.ws/contr_int/extratob.pdf"; // Substituir pela URL real
 
 export default function GestaoGerencial() {
   const navigate = useNavigate();
@@ -223,29 +219,6 @@ export default function GestaoGerencial() {
             );
           })}
 
-          {/* Extrato — botão link destacado */}
-          <section>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-9 h-9 rounded-xl border bg-gray-50 border-gray-200 flex items-center justify-center flex-shrink-0">
-                <Receipt className="w-4 h-4 text-gray-500" strokeWidth={2} />
-              </div>
-              <h2 className="font-roboto font-black text-gray-800 text-base uppercase tracking-widest">
-                Extrato
-              </h2>
-              <div className="flex-1 h-px bg-gray-200" />
-            </div>
-
-            <a
-              href={EXTRATO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 bg-[#FFC124] hover:bg-[#E6A800] text-white font-roboto font-bold uppercase tracking-wider text-sm px-6 py-3.5 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-[#FFC124]/25"
-            >
-              <Receipt className="w-4 h-4" />
-              Acessar Extrato
-              <ExternalLink className="w-3.5 h-3.5 opacity-70" />
-            </a>
-          </section>
         </div>
       </main>
 
